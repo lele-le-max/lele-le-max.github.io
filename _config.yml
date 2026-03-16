@@ -1,0 +1,62 @@
+# Minimal Mistakes Jekyll Theme - GitHub Pages 配置
+remote_theme: mmistakes/minimal-mistakes@4.26.2
+plugins:
+  - jekyll-remote-theme
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-paginate
+
+# 网站基本信息
+title: "我的博客"
+subtitle: "记录生活，分享技术"
+name: "lele-le-max"
+description: "欢迎来到我的个人博客"
+url: "https://bananale.top"
+baseurl: ""
+repository: "lele-le-max/lele-le-max.github.io"
+
+# 作者信息
+author:
+  name: "lele-le-max"
+  bio: ""
+  avatar: ""
+
+# 主题设置
+minimal_mistakes_skin: "default"  # 可选: default, air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise
+locale: "zh-CN"
+
+# 布局
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      comments: true
+      share: true
+      related: true
+  - scope:
+      path: ""
+    values:
+      layout: single
+
+# 首页
+paginate: 10
+paginate_path: /page:num/
+
+# 目录
+toc: true
+toc_sticky: true
+
+# 评论（暂时关闭，需要的话可以配 disqus）
+comments: false
+
+# 社交链接（按需取消注释）
+# github_username: lele-le-max
+# twitter_username:
+
+# Markdown 设置
+markdown: kramdown
+highlighter: rouge
